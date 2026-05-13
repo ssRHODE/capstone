@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MavPaths</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="main">
+        <h1>MavPaths Transfer Finder</h1>
+
+        <p> Select your community college and degree to find your UNO pathway. </p>
+
+        <div class="section">
+            <label>College</label>
+            <select id="collegeSelect">
+                <option value=""> Select a school </option>
+            </select>
+        </div>
+
+        <div class="section">
+            <label>Degree</label>
+            <select id="degreeSelect" disabled>
+                <option value=""> Select a degree </option>
+            </select>
+        </div>
+
+        <div class="section">
+            <label>UNO Degree</label>
+            <div id="unoResult">
+                <span id="unoText"> Select a degree above </span>
+            </div>
+        </div>
+
+        <button id="submitBtn" disabled> View Transfer Pathway </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
