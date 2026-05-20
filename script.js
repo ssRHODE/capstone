@@ -3,283 +3,587 @@
 const transferInfo = {
 
     "Central Community College": [
-
         {
-            name: "Architectural Engineering focus A.S",
+            name: "CCC A.S. in (Architectural Engineering focus)",
             unoDegree: "B.S. in Architectural Engineering",
             link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ccc/ccc-arch.eng.php"
         },
-
         {
-            name: "Civil Engineering focus A.S",
+            name: "CCC A.S. in (Civil Engineering focus)",
             unoDegree: "B.S. in Civil Engineering",
-            link: "https://www.unomaha.edu/college-of-engineering/civil-engineering/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ccc/ccc-civ.eng.php"
         },
-
         {
-            name: "Computer Engineering focus A.S",
+            name: "CCC A.S. in (Computer Engineering focus)",
             unoDegree: "B.S. in Computer Engineering",
-            link: "https://www.unomaha.edu/college-of-engineering/computer-electronics-engineering/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ccc/ccc-comp.eng.php"
         },
-
         {
-            name: "Construction Engineering focus A.S",
+            name: "CCC A.S. in (Construction Engineering focus)",
             unoDegree: "B.S. in Construction Engineering",
-            link: "https://www.unomaha.edu/college-of-engineering/construction-engineering/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ccc/ccc-const.eng.php"
         },
-
         {
-            name: "Construction Management focus A.S",
+            name: "CCC A.S. in (Construction Management focus)",
             unoDegree: "B.S. in Construction Management",
-            link: "https://www.unomaha.edu/college-of-engineering/construction-management/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ccc/ccc-const.mgmt.php"
         },
-
         {
-            name: "Criminology and Criminal Justice A.A",
+            name: "CCC A.A. (Criminology and Criminal Justice focus)",
             unoDegree: "B.S. in Criminology and Criminal Justice",
-            link: "https://www.unomaha.edu/college-of-public-affairs-and-community-service/criminology-and-criminal-justice/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ccc/ccc-crcj.php"
         },
-
         {
-            name: "Electrical Engineering focus A.S",
+            name: "CCC A.S. in (Electrical Engineering focus)",
             unoDegree: "B.S. in Electrical Engineering",
-            link: "https://www.unomaha.edu/college-of-engineering/electrical-engineering/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ccc/ccc-elec.eng.php"
         },
-
         {
-            name: "Theatre focus A.A",
+            name: "CCC A.A. (Journalism and Media Communication - Emerging Media Concentration - focus)",
+            unoDegree: "B.S. in Journalism and Media Communication",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ccc/ccc-jmc-emermed-aa.php"
+        },
+        {
+            name: "CCC A.A.S. Media Arts (Multimedia Specialization) - Emerging Media",
+            unoDegree: "B.S. in Journalism and Media Communication",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ccc/ccc-jmc-emermed-aas-mms.php"
+        },
+        {
+            name: "CCC A.S. (Journalism and Media Communication - Emerging Media Concentration - focus)",
+            unoDegree: "B.S. in Journalism and Media Communication",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ccc/ccc-jmc-emermed-as.php"
+        },
+        {
+            name: "CCC A.A. (Journalism and Media Communication - PR and Advertising Concentration - focus)",
+            unoDegree: "B.S. in Journalism and Media Communication",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ccc/ccc-jmc-pradver-aa.php"
+        },
+        {
+            name: "CCC A.A.S. Media Arts (Graphic Design Specialization) - PR and Advertising",
+            unoDegree: "B.S. in Journalism and Media Communication",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ccc/ccc-jmc-pradver-aas-gds.php"
+        },
+        {
+            name: "CCC A.A.S. Media Arts (Multimedia Specialization) - PR and Advertising",
+            unoDegree: "B.S. in Journalism and Media Communication",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ccc/ccc-jmc-pradver-aas-mms.php"
+        },
+        {
+            name: "CCC A.S. (Journalism and Media Communication - PR and Advertising Concentration - focus)",
+            unoDegree: "B.S. in Journalism and Media Communication",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ccc/ccc-jmc-pradver-as.php"
+        },
+        {
+            name: "CCC A.A. (Theatre focus)",
             unoDegree: "B.A. in Theatre",
-            link: "https://www.unomaha.edu/college-of-communication-fine-arts-and-media/theatre/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ccc/ccc-thea.php"
         }
     ],
 
     "Iowa Western Community College": [
-
         {
-            name: "Business Administration A.A",
-            unoDegree: "B.S. in Business Administration (BSBA)",
-            link: "https://www.unomaha.edu/college-of-business-administration/"
+            name: "IWCC A.A. Business Administration",
+            unoDegree: "B.S. Business Administration (BSBA)",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/iwcc/iwcc-bus.php"
         }
     ],
 
     "Little Priest Tribal College": [
-
         {
-            name: "Biology A.S",
+            name: "LPTC A.S. in Biology",
             unoDegree: "B.S. in Biology",
-            link: "https://www.unomaha.edu/college-of-arts-and-sciences/biology/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/lptc/lptc-biol.php"
         },
-
         {
-            name: "Business A.S",
-            unoDegree: "B.S. in Business Administration (BSBA)",
-            link: "https://www.unomaha.edu/college-of-business-administration/"
+            name: "LPTC A.S. Business",
+            unoDegree: "B.S. Business Administration (BSBA)",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/lptc/lptc-bus.php"
+        }
+    ],
+
+    "Metropolitan Community College": [
+        {
+            name: "MCC L.A.T.A.S. (Architectural Engineering focus)",
+            unoDegree: "B.S. in Architectural Engineering",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-arch.eng.php"
         },
-
         {
-            name: "Sociology focus A.A.L.A",
-            unoDegree: "B.A. in Sociology",
-            link: "https://www.unomaha.edu/college-of-arts-and-sciences/sociology-and-anthropology/"
+            name: "MCC L.A.T.A.A. (Aviation focus)",
+            unoDegree: "B.S. in Aviation",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-avn.php"
+        },
+        {
+            name: "MCC L.A.T.A.S. (Biology focus)",
+            unoDegree: "B.S. in Biology",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-biol.php"
+        },
+        {
+            name: "MCC A.A. Business Administration (BSTAA)",
+            unoDegree: "B.S. Business Administration (BSBA)",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-bus.php"
+        },
+        {
+            name: "MCC L.A.T.A.S. (Chemistry focus)",
+            unoDegree: "B.S. in Chemistry",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-chem.php"
+        },
+        {
+            name: "MCC L.A.T.A.S. (Civil Engineering focus)",
+            unoDegree: "B.S. in Civil Engineering",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-civ.eng.php"
+        },
+        {
+            name: "MCC L.A.T.A.A. (Communication Studies focus)",
+            unoDegree: "B.A. in Communication Studies",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-commstu.php"
+        },
+        {
+            name: "MCC L.A.T.A.S. (Computer Engineering focus)",
+            unoDegree: "B.S. in Computer Engineering",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-comp.eng.php"
+        },
+        {
+            name: "MCC A.S. Computer Science (CTSAS)",
+            unoDegree: "B.S. in Computer Science",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-comp.sci.php"
+        },
+        {
+            name: "MCC L.A.T.A.S. (Construction Engineering focus)",
+            unoDegree: "B.S. in Construction Engineering",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-const.eng.php"
+        },
+        {
+            name: "MCC L.A.T.A.S. (Construction Management focus)",
+            unoDegree: "B.S. in Construction Management",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-const.mgmt.php"
+        },
+        {
+            name: "MCC A.S. in Criminal Justice",
+            unoDegree: "B.S. in Criminology and Criminal Justice (BCCJ)",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-crcj.php"
+        },
+        {
+            name: "MCC CTCAS (Computer Technology Transfer - Cybersecurity)",
+            unoDegree: "B.S. in Cybersecurity",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-cybr.php"
+        },
+        {
+            name: "MCC L.A.T.A.A. (Education - Elementary Education focus)",
+            unoDegree: "B.S. in Education - Elementary Education",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-ed-elem-inclusive-educator.php"
+        },
+        {
+            name: "MCC L.A.T.A.S. (Education - Secondary Education focus) - Biology Endorsement",
+            unoDegree: "B.S. in Education - Secondary Education (Biology Endorsement)",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-ed-sec-biol.php"
+        },
+        {
+            name: "MCC L.A.T.A.S. (Education - Secondary Education focus) - Chemistry Endorsement",
+            unoDegree: "B.S. in Education - Secondary Education (Chemistry Endorsement)",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-ed-sec-chem.php"
+        },
+        {
+            name: "MCC L.A.T.A.A. (Education - Secondary Education focus) - English Language Arts Endorsement",
+            unoDegree: "B.S. in Education - Secondary Education (English Language Arts Endorsement)",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-ed-sec-ela.php"
+        },
+        {
+            name: "MCC L.A.T.A.S. (Education - Secondary Education focus) - Mathematics Endorsement",
+            unoDegree: "B.S. in Education - Secondary Education (Mathematics Endorsement)",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-ed-sec-math.php"
+        },
+        {
+            name: "MCC L.A.T.A.S. (Education - Secondary Education focus) - Science Endorsement",
+            unoDegree: "B.S. in Education - Secondary Education (Science Endorsement)",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-ed-sec-science.php"
+        },
+        {
+            name: "MCC L.A.T.A.A. (Education - Secondary Education focus) - Social Science Endorsement",
+            unoDegree: "B.S. in Education - Secondary Education (Social Science Endorsement)",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-ed-sec-socsci.php"
+        },
+        {
+            name: "MCC L.A.T.A.S. (Electronic Engineering focus)",
+            unoDegree: "B.S. in Electrical Engineering",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-elec.eng.php"
+        },
+        {
+            name: "MCC L.A.T.A.A. (English focus) - Creative Nonfiction Concentration",
+            unoDegree: "B.A. in English",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-engl-cnf.php"
+        },
+        {
+            name: "MCC L.A.T.A.A. (English focus) - Language Studies Concentration",
+            unoDegree: "B.A. in English",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-engl-languagestudies.php"
+        },
+        {
+            name: "MCC L.A.T.A.A. (English focus) - Lits in English Concentration",
+            unoDegree: "B.A. in English",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-engl-litsinenglish.php"
+        },
+        {
+            name: "MCC L.A.T.A.S. (Environmental Engineering focus)",
+            unoDegree: "B.S. in Environmental Engineering",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-env.eng.php"
+        },
+        {
+            name: "MCC L.A.T.A.A. (Gerontology focus) - Administration Concentration",
+            unoDegree: "B.S. in Gerontology",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-gero-admin-lataa.php"
+        },
+        {
+            name: "MCC L.A.T.A.A. (Gerontology focus) - Healthy Aging Concentration",
+            unoDegree: "B.S. in Gerontology (Healthy Aging Concentration)",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-gero-healthyaging-lataa.php"
+        },
+        {
+            name: "MCC H.S.G.R.C.",
+            unoDegree: "B.S. in Gerontology",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-gero-hsgrc.php"
+        },
+        {
+            name: "MCC L.A.T.A.A. (Gerontology focus) - Pre-Health Concentration",
+            unoDegree: "B.S. in Gerontology",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-gero-pre-health-lataa.php"
+        },
+        {
+            name: "MCC L.A.T.A.S. (Kinesiology focus)",
+            unoDegree: "B.S. in Education, Kinesiology",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-kins-latas.php"
+        },
+        {
+            name: "MCC L.A.T.A.S. (Mathematics focus)",
+            unoDegree: "B.S. in Mathematics",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-math.php"
+        },
+        {
+            name: "MCC A.S. Management Information Systems (CTMAS)",
+            unoDegree: "B.S. in Management Information Systems (BIS)",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-mis.php"
+        },
+        {
+            name: "MCC L.A.T.A.S. (Physics focus)",
+            unoDegree: "B.S. in Physics",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-phys.php"
+        },
+        {
+            name: "MCC L.A.T.A.A. (Political Science focus)",
+            unoDegree: "B.S. in Political Science",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-psci.php"
+        },
+        {
+            name: "MCC L.A.T.A.A. (Psychology focus)",
+            unoDegree: "B.A. in Psychology",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-psyc.php"
+        },
+        {
+            name: "MCC L.A.T.A.A. (Public Health focus)",
+            unoDegree: "B.S. in Public Health",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-pubh-lataa.php"
+        },
+        {
+            name: "MCC P.H.A.A.S. (Public Health focus)",
+            unoDegree: "B.S. in Public Health",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-pubh-phaas.php"
+        },
+        {
+            name: "MCC ARTAA (Art) - 2-D Arts",
+            unoDegree: "B.A. in Studio Art, concentration in 2-D Arts",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-sa.2d.php"
+        },
+        {
+            name: "MCC ARTAA (Art) - 3-D Arts",
+            unoDegree: "B.A. in Studio Art, concentration in 3-D Arts",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-sa.3d.php"
+        },
+        {
+            name: "MCC ARTAA (Art) - Art Education",
+            unoDegree: "B.A. in Studio Art, concentration in Studio Art with Art Education concentration",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-sa.arted.php"
+        },
+        {
+            name: "MCC ARTAA (Art) - Graphic Design",
+            unoDegree: "B.A. in Studio Art, concentration in Graphic Design",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-sa.gd.php"
+        },
+        {
+            name: "MCC ARTAA (Art) - Illustration",
+            unoDegree: "B.A. in Studio Art, concentration in Illustration",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-sa.illus.php"
+        },
+        {
+            name: "MCC ARTAA (Art) - Media Arts",
+            unoDegree: "B.A. in Studio Art, concentration in Media Arts",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-sa.ma.php"
+        },
+        {
+            name: "MCC L.A.T.A.A. (Sociology focus)",
+            unoDegree: "B.S. in Sociology",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-soci-sj.php"
+        },
+        {
+            name: "MCC Human Services Transfer (HSTAA)",
+            unoDegree: "B.S. in Social Work",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mcc/mcc-sowk.php"
+        }
+    ],
+
+    "Mid-Plains Community College": [
+        {
+            name: "MPCC A.S. (Architectural Engineering focus)",
+            unoDegree: "B.S. in Architectural Engineering",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mpcc/mpcc-arch.eng.php"
+        },
+        {
+            name: "MPCC A.S. (Civil Engineering focus)",
+            unoDegree: "B.S. in Civil Engineering",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mpcc/mpcc-civ.eng.php"
+        },
+        {
+            name: "MPCC A.S. (Computer Engineering focus)",
+            unoDegree: "B.S. in Computer Engineering",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mpcc/mpcc-comp.eng.php"
+        },
+        {
+            name: "MPCC A.S. (Construction Engineering focus)",
+            unoDegree: "B.S. in Construction Engineering",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mpcc/mpcc-const.eng.php"
+        },
+        {
+            name: "MPCC A.S. (Construction Management focus)",
+            unoDegree: "B.S. in Construction Management",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mpcc/mpcc-const.mgmt.php"
+        },
+        {
+            name: "MPCC A.S. (Electrical Engineering focus)",
+            unoDegree: "B.S. in Electrical Engineering",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mpcc/mpcc-elec.eng.php"
+        },
+        {
+            name: "MPCC A.A., Graphic Design Transfer",
+            unoDegree: "B.A. in Studio Art, concentration in Graphic Design",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/mpcc/mpcc-sa.gd.php"
         }
     ],
 
     "Nebraska Indian Community College": [
-
         {
-            name: "General Studies A.A.",
-            unoDegree: null,
-            link: ""
+            name: "NICC A.A. General Studies",
+            unoDegree: "B.M.S. (Bachelor of Multidisciplinary Studies)",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/nicc/nicc-bms.php"
         },
-
         {
-            name: "General Liberal Arts (Emergency Management, Concentration in Criminology and Criminal Justice focus) A.A.",
-            unoDegree: "B.S. in Criminology and Criminal Justice",
-            link: "https://www.unomaha.edu/college-of-public-affairs-and-community-service/criminology-and-criminal-justice/"
+            name: "NICC A.A. General Liberal Arts (Emergency Management, concentration in Criminology and Criminal Justice focus)",
+            unoDegree: "B.S. in Emergency Management, concentration in Criminology and Criminal Justice",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/nicc/nicc-bsem-crcj.php"
         },
-
         {
-            name: "Native American Studies (Contemporary Tribal Leadership Emphasis) A.A.",
-            unoDegree: null,
-            link: ""
+            name: "NICC A.A. Native American Studies (Contemporary Tribal Leadership emphasis)",
+            unoDegree: "B.S. in Emergency Management, concentration in Tribal Management and Emergency Services",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/nicc/nicc-bsem-tmes-ctl.php"
         },
-
         {
-            name: "Native American Studies (History and Traditional Culture Emphasis) A.A",
-            unoDegree: null,
-            link: ""
+            name: "NICC A.A. Native American Studies (History and Traditional Culture emphasis)",
+            unoDegree: "B.S. Emergency Management, concentration in Tribal Management and Emergency Services",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/nicc/nicc-bsem-tmes-htc.php"
         }
     ],
 
     "Northeast Community College": [
-
         {
-            name: "Architectural Engineering focus A.S",
+            name: "NCC A.S. in (Architectural Engineering focus)",
             unoDegree: "B.S. in Architectural Engineering",
-            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ccc/ccc-arch.eng.php"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ncc/ncc-arch.eng.php"
         },
-
         {
-            name: "Business Administration A.A",
-            unoDegree: "B.S. in Business Administration (BSBA)",
-            link: "https://www.unomaha.edu/college-of-business-administration/"
+            name: "NCC A.A. in Business Administration",
+            unoDegree: "B.S. in Business Administration",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ncc/ncc-bus.php"
         },
-
         {
-            name: "Civil Engineering focus A.S",
+            name: "NCC A.S. in (Civil Engineering focus)",
             unoDegree: "B.S. in Civil Engineering",
-            link: "https://www.unomaha.edu/college-of-engineering/civil-engineering/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ncc/ncc-civ.eng.php"
         },
-
         {
-            name: "Computer Engineering focus A.S",
+            name: "NCC A.S. in (Computer Engineering focus)",
             unoDegree: "B.S. in Computer Engineering",
-            link: "https://www.unomaha.edu/college-of-engineering/computer-electronics-engineering/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ncc/ncc-comp.eng.php"
         },
-
         {
-            name: "Construction Engineering focus A.S",
+            name: "NCC A.A. in Information Technology Transfer (Computer Science)",
+            unoDegree: "B.S. in Computer Science",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ncc/ncc-comp.sci.csci.php"
+        },
+        {
+            name: "NCC A.S. in (Construction Engineering focus)",
             unoDegree: "B.S. in Construction Engineering",
-            link: "https://www.unomaha.edu/college-of-engineering/construction-engineering/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ncc/ncc-const.eng.php"
         },
-
         {
-            name: "Construction Management focus A.S",
+            name: "NCC A.S. in (Construction Management focus)",
             unoDegree: "B.S. in Construction Management",
-            link: "https://www.unomaha.edu/college-of-engineering/construction-management/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ncc/ncc-const.mgmt.php"
         },
-
         {
-            name: "Criminal Justice [Corrections Concentration] A.A",
+            name: "NCC A.A. in Criminal Justice [Corrections concentration]",
             unoDegree: "B.S. in Criminology and Criminal Justice",
-            link: "https://www.unomaha.edu/college-of-public-affairs-and-community-service/criminology-and-criminal-justice/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ncc/ncc-crcj.cor.php"
         },
-
         {
-            name: "Criminal Justice [Law Enforcement Concentration] A.A",
+            name: "NCC A.A. in Criminal Justice [Law Enforcement concentration]",
             unoDegree: "B.S. in Criminology and Criminal Justice",
-            link: "https://www.unomaha.edu/college-of-public-affairs-and-community-service/criminology-and-criminal-justice/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ncc/ncc-crcj.le.php"
         },
-
         {
-            name: "Electrical Engineering focus A.S",
+            name: "NCC A.A. in Information Technology Transfer (Computer Science) - Cybersecurity AA-BS",
+            unoDegree: "B.S. in Cybersecurity",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ncc/ncc-cybr-aa-bs.php"
+        },
+        {
+            name: "NCC A.A.S. in Information Security and Technical Services Support Conc.",
+            unoDegree: "B.S. in Cybersecurity",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ncc/ncc-cybr-aas-bs.php"
+        },
+        {
+            name: "NCC A.S. in (Electrical Engineering focus)",
             unoDegree: "B.S. in Electrical Engineering",
-            link: "https://www.unomaha.edu/college-of-engineering/electrical-engineering/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ncc/ncc-elec.eng.php"
         },
-
         {
-            name: "Graphic Design A.A",
+            name: "NCC A.S. in Information Technology Transfer (Computer Information Systems)",
+            unoDegree: "B.S. in Management Information Systems",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ncc/ncc-mis.cis.php"
+        },
+        {
+            name: "NCC A.A. in Graphic Design",
             unoDegree: "B.A. in Studio Art, concentration in Graphic Design",
-            link: "https://www.unomaha.edu/college-of-communication-fine-arts-and-media/art-and-art-history/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ncc/ncc-sa.gd.php"
         },
-
         {
-            name: "Social Work A.A",
+            name: "NCC A.A. in Social Work",
             unoDegree: "B.S. in Social Work",
-            link: "https://www.unomaha.edu/college-of-public-affairs-and-community-service/social-work/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ncc/ncc-sowk.php"
         },
-
         {
-            name: "Theatre A.A",
+            name: "NCC A.A. in Theatre",
             unoDegree: "B.A. in Theatre",
-            link: "https://www.unomaha.edu/college-of-communication-fine-arts-and-media/theatre/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ncc/ncc-thea.php"
         }
     ],
+
     "Southeast Community College": [
-
         {
-            name: "Architectural Engineering focus A.S",
+            name: "SCC A.A. Academic Transfer (Social Work focus)",
+            unoDegree: "B.S. in Social Work",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/scc/scc-aa-sowk.php"
+        },
+        {
+            name: "SCC A.S. in (Architectural Engineering focus)",
             unoDegree: "B.S. in Architectural Engineering",
-            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ccc/ccc-arch.eng.php"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/scc/scc-arch.eng.php"
         },
-
         {
-            name: "Business Administration A.A",
-            unoDegree: "B.S. in Business Administration (BSBA)",
-            link: "https://www.unomaha.edu/college-of-business-administration/"
+            name: "SCC A.A. in Business",
+            unoDegree: "B.S. in Business Administration",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/scc/scc-bus.php"
         },
-
         {
-            name: "Civil Engineering focus A.S",
+            name: "SCC A.S. in (Civil Engineering focus)",
             unoDegree: "B.S. in Civil Engineering",
-            link: "https://www.unomaha.edu/college-of-engineering/civil-engineering/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/scc/scc-civ.eng.php"
         },
-
         {
-            name: "Computer Engineering focus A.S",
+            name: "SCC A.S. in (Computer Engineering focus)",
             unoDegree: "B.S. in Computer Engineering",
-            link: "https://www.unomaha.edu/college-of-engineering/computer-electronics-engineering/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/scc/scc-comp.eng.php"
         },
-
         {
-            name: "Construction Engineering focus A.S",
+            name: "SCC A.A.S. in Computer Information Technology, Applications Development",
+            unoDegree: "B.S. in Computer Science",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/scc/scc-compsci.php"
+        },
+        {
+            name: "SCC A.S. in (Construction Engineering focus)",
             unoDegree: "B.S. in Construction Engineering",
-            link: "https://www.unomaha.edu/college-of-engineering/construction-engineering/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/scc/scc-const.eng.php"
         },
-
         {
-            name: "Construction Management focus A.S",
+            name: "SCC A.S. in (Construction Management focus)",
             unoDegree: "B.S. in Construction Management",
-            link: "https://www.unomaha.edu/college-of-engineering/construction-management/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/scc/scc-const.mgmt.php"
         },
-
         {
-            name: "Criminology and Criminal Justice A.A",
-            unoDegree: "B.S. in Criminology and Criminal Justice",
-            link: "https://www.unomaha.edu/college-of-public-affairs-and-community-service/criminology-and-criminal-justice/"
+            name: "SCC A.A.S. in Computer Information Technology, Cybersecurity",
+            unoDegree: "B.S. in Cybersecurity",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/scc/scc-cyber.php"
         },
-
         {
-            name: "Electrical Engineering focus A.S",
+            name: "SCC A.S. in (Electrical Engineering focus)",
             unoDegree: "B.S. in Electrical Engineering",
-            link: "https://www.unomaha.edu/college-of-engineering/electrical-engineering/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/scc/scc-elec.eng.php"
+        },
+        {
+            name: "SCC A.A.S. Human Services",
+            unoDegree: "B.S. in Social Work",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/scc/scc-hsaas-sowk.php"
         }
     ],
 
     "Wayne State College": [
-
         {
-            name: "Coursework (Pre-Engineering focus)",
+            name: "WSC Coursework (Pre-Engineering focus)",
             unoDegree: "B.S. in Civil Engineering",
-            link: "https://www.unomaha.edu/college-of-engineering/civil-engineering/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/wsc/wsc-civ.eng.php"
         }
     ],
 
     "Western Nebraska Community College": [
-
         {
-            name: "Architectural Engineering focus A.S",
+            name: "WNCC A.S. in (Architectural Engineering focus)",
             unoDegree: "B.S. in Architectural Engineering",
-            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/ccc/ccc-arch.eng.php"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/wncc/wncc-arch.eng.php"
         },
-
         {
-            name: "Civil Engineering focus A.S",
+            name: "WNCC A.S. in (Civil Engineering focus)",
             unoDegree: "B.S. in Civil Engineering",
-            link: "https://www.unomaha.edu/college-of-engineering/civil-engineering/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/wncc/wncc-civ.eng.php"
         },
-
         {
-            name: "Computer Engineering focus A.S",
+            name: "WNCC A.S. in (Computer Engineering focus)",
             unoDegree: "B.S. in Computer Engineering",
-            link: "https://www.unomaha.edu/college-of-engineering/computer-electronics-engineering/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/wncc/wncc-comp.eng.php"
         },
-
         {
-            name: "Construction Engineering focus A.S",
+            name: "WNCC A.S. Computer Science",
+            unoDegree: "B.S. in Computer Science",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/wncc/wncc-compsci.php"
+        },
+        {
+            name: "WNCC A.S. Computer Science - to Cybersecurity",
+            unoDegree: "B.S. in Cybersecurity",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/wncc/wncc-compsci-cyber.php"
+        },
+        {
+            name: "WNCC A.S. in (Construction Engineering focus)",
             unoDegree: "B.S. in Construction Engineering",
-            link: "https://www.unomaha.edu/college-of-engineering/construction-engineering/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/wncc/wncc-const.eng.php"
         },
-
         {
-            name: "Construction Management focus A.S",
+            name: "WNCC A.S. in (Construction Management focus)",
             unoDegree: "B.S. in Construction Management",
-            link: "https://www.unomaha.edu/college-of-engineering/construction-management/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/wncc/wncc-const.mgmt.php"
         },
-
         {
-            name: "Electrical Engineering focus A.S",
+            name: "WNCC A.A. Information Technology, Cybersecurity option",
+            unoDegree: "B.S. in Cybersecurity",
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/wncc/wncc-cyber.php"
+        },
+        {
+            name: "WNCC A.S. in (Electrical Engineering focus)",
             unoDegree: "B.S. in Electrical Engineering",
-            link: "https://www.unomaha.edu/college-of-engineering/electrical-engineering/"
+            link: "https://www.unomaha.edu/registrar/students/before-you-enroll/transfer-credit/guided-pathways/wncc/wncc-elec.eng.php"
         }
     ]
 };
