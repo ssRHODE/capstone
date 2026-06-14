@@ -14,27 +14,41 @@
         <p> Select your community college and degree to find your UNO pathway. </p>
 
         <div class="section">
-            <label>College</label>
+            <label for="collegeSelect">Community / Tribal College</label>
             <select id="collegeSelect">
-                <option value=""> Select a school </option>
+                <option value="">Select a school...</option>
             </select>
         </div>
 
         <div class="section">
-            <label>Degree</label>
+            <label for="degreeSelect">Community / Tribal College Degree</label>
             <select id="degreeSelect" disabled>
-                <option value=""> Select a degree </option>
+                <option value="">Select a degree...</option>
             </select>
         </div>
 
         <div class="section">
             <label>UNO Degree</label>
             <div id="unoResult">
-                <span id="unoText"> Select a degree above </span>
+                <span id="unoText">UNO pathway will appear here</span>
             </div>
         </div>
 
-        <button id="submitBtn" disabled> View Transfer Pathway </button>
+        <div class="button-row">
+            <button id="submitBtn" disabled>Submit</button>
+        </div>
+
+        <hr class="divider">
+
+        <div class="section">
+            <label for="degreeSearch">Search by UNO Degree Name:</label>
+            <input type="text" id="degreeSearch">
+        </div>
+
+        <div class="reset-bottom">
+            <button type= "button" id="resetBtn" >Reset Form</button>
+        </div>
+
     </div>
 
     <script src="script.js"></script>
