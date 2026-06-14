@@ -1,26 +1,20 @@
 # MavPaths Transfer Finder
 
 ## Overview
-MavPaths Transfer Finder is a simple web application that helps students explore transfer pathways from Nebraska community colleges to the University of Nebraska at Omaha (UNO). Users can select their college and degree to view the corresponding UNO program and access official transfer pathway links.
+MavPaths Transfer Finder is a simple web application that helps students and advisors explore transfer pathways from community and tribal colleges to the University of Nebraska Omaha (UNO).
 
 ## Features
-- Dropdown selection for community colleges
-- Dynamic degree list based on selected college
-- Displays corresponding UNO degree program
-- Provides direct links to official UNO transfer pathways
-- Simple and responsive UI using HTML, CSS, and JavaScript
-
-## How It Works
-1. Select a community college from the dropdown.
-2. Select a degree from the dropdown.
-3. The matching UNO degree appears automatically.
-4. Click "View Transfer Pathway" to open the official UNO page.
+- Select a community or tribal college.
+- View available degree options for the selected institution.
+- Display the corresponding UNO pathway.
+- Search by UNO degree name.
+- Open the official UNO Guided Pathways page.
+- Reset the form and make a new search.
 
 ## Project Structure
-- `index.html` → Main webpage structure
-- `style.css` → Styling and layout
-- `script.js` → Data and interactive functionality
+- `index.html` – User interface
+- `style.css` – Styling and layout
+- `script.js` – Transfer pathway data and application logic
 
-## Notes
-- Some programs may not have a direct UNO pathway listed.
-- External links open in a new tab.
+## Requirements
+MavPaths runs in any modern web browser and requires no additional software or installation.
