@@ -590,100 +590,222 @@ const transferInfo = {
 
 // UI elements
 
+const degreeText = "Select a degree...";
+const placeholderText = "UNO pathway will appear here";
+
+const collegeAbbreviations = 
+{
+    "Central Community College": "CCC",
+    "Iowa Western Community College": "IWCC",
+    "Little Priest Tribal College": "LPTC",
+    "Metropolitan Community College": "MCC",
+    "Mid-Plains Community College": "MPCC",
+    "Nebraska Indian Community College": "NICC",
+    "Northeast Community College": "NCC",
+    "Southeast Community College": "SCC",
+    "Wayne State College": "WSC",
+    "Western Nebraska Community College": "WNCC"
+};
+
 const collegeDropdown = document.getElementById("collegeSelect");
 const degreeDropdown = document.getElementById("degreeSelect");
-const result = document.getElementById("unoText");
+const unoText = document.getElementById("unoText");
 const submitButton = document.getElementById("submitBtn");
+const searchInput = document.getElementById("degreeSearch");
+const resetButton = document.getElementById("resetBtn");
 
-let currentLink = "";
+// Search results list
 
-// Initialize college dropdown
+const searchResults = document.createElement("select");
+searchResults.id = "searchResults";
+searchResults.size = 10;
+searchInput.insertAdjacentElement("afterend", searchResults);
 
-let colleges = Object.keys(transferInfo);
+let allPathways = [];
 
-colleges.sort();
-
-// Adding the colleges in the dropdown menu
-for (const college of colleges)
+for (const selectedCollege in transferInfo)
 {
-    let option = document.createElement("option");
-    option.value = college;
-    option.textContent = college;
-    collegeDropdown.appendChild(option);
+    transferInfo[selectedCollege].forEach(pathway => { allPathways.push({
+        selectedCollege: selectedCollege,
+        name: pathway.name,
+        unoDegree: pathway.unoDegree,
+        link: pathway.link
+      });
+    });
 }
 
-// College selection
-
-collegeDropdown.addEventListener("change", function ()
+function formatPathwayName(selectedCollege, ccDegree) 
 {
-    let selectedCollege = collegeDropdown.value;
-    degreeDropdown.innerHTML = '<option value="">Select a degree</option>';
-    result.textContent = "Select a degree above";
-    submitButton.disabled = true;
-    currentLink = "";
+    const abbr = collegeAbbreviations[selectedCollege];
+    const degreeStripped = ccDegree.replace(new RegExp(`^${abbr}\\s*`), "");
+    return `${selectedCollege} (${abbr}) ${degreeStripped}`;
+}
 
-    if (selectedCollege === "")
+function createOption({
+    value = "",
+    text = "",
+    className = "",
+    disabled = false,
+    selected = false
+})
+{
+    const opt = document.createElement("option");
+    opt.value = value;
+    opt.textContent = text;
+    opt.disabled = disabled;
+    opt.selected = selected;
+    if (className)
     {
-        degreeDropdown.disabled = true;
-        return;
+        opt.className = className;
     }
+    return opt;
+}
 
-    degreeDropdown.disabled = false;
+// Reset degree dropdown
 
-    let degrees = transferInfo[selectedCollege];
+function resetDegreeDropdown()
+{
+    degreeDropdown.innerHTML = "";
+    degreeDropdown.appendChild(
+        createOption({
+            value: "",
+            text: degreeText,
+            disabled: true,
+            selected: true
+        })
+    );
+    degreeDropdown.disabled = true;
+}
 
-    // Adding degrees in the dropdown
-    for (const degree of degrees)
+// Clears result
+
+function clearResult() 
+{
+    unoText.textContent = placeholderText;
+    submitButton.disabled = true;
+    submitButton.dataset.link = "";
+}
+
+// College dropdown list
+
+Object.keys(transferInfo)
+    .sort()
+    .forEach(selectedCollege => { collegeDropdown.appendChild(createOption({ value: selectedCollege, text: selectedCollege })); });
+
+// Shows degrees for selected college
+
+collegeDropdown.addEventListener("change", function () 
+{
+    resetDegreeDropdown();
+    clearResult();
+    const selectedCollege = this.value;
+    if (!selectedCollege) 
     {
-        let option = document.createElement("option");
-        option.value = degree.name;
-        option.textContent = degree.name;
-        degreeDropdown.appendChild(option);
+      return;
+    }
+    degreeDropdown.disabled = false;
+    transferInfo[selectedCollege].forEach(({ name }) => { degreeDropdown.appendChild(createOption({ value: name, text: name })); });
+});
+
+// Shows UNO pathway
+
+degreeDropdown.addEventListener("change", function () 
+{
+    clearResult();
+    const selectedDegree = this.value;
+    if (!selectedDegree)
+    {
+      return; 
+    }
+    const selectedPathway = transferInfo[collegeDropdown.value].find(d => d.name === selectedDegree);
+    if (selectedPathway) 
+    {
+        unoText.textContent = selectedPathway.unoDegree;
+        submitButton.dataset.link = selectedPathway.link;
+        submitButton.disabled = false;
+    } else 
+    {
+        unoText.textContent = "No direct UNO pathway found.";
     }
 });
 
-// Degree selection
+// Opens pathway page
 
-degreeDropdown.addEventListener("change", function ()
+submitButton.addEventListener("click", function () 
 {
-    let selectedDegree = degreeDropdown.value;
-    submitButton.disabled = true;
-    currentLink = "";
-
-    if (selectedDegree === "")
+    const link = this.dataset.link;
+    if (link)
     {
-        result.textContent = "Select a degree above";
+        window.open(link, "_blank");
+    }
+});
+
+// Reset form
+
+resetButton.addEventListener("click", function () 
+{
+    collegeDropdown.value = "";
+    resetDegreeDropdown();
+    clearResult();
+    searchInput.value = "";
+    searchResults.innerHTML = "";
+    searchResults.style.display = "none";
+});
+
+// Search UNO degrees
+
+searchInput.addEventListener("input", function () 
+{
+    const input = this.value.trim().toLowerCase();
+    searchResults.innerHTML = "";
+    if (!input) 
+    {
+        searchResults.style.display = "none";
+        return;
+    }
+    const filteredResults = allPathways.filter(p => p.unoDegree.toLowerCase().includes(input));
+    if (filteredResults.length === 0) 
+    {
+        searchResults.appendChild(createOption({ text: "No matching UNO degrees found.", disabled: true }));
+        searchResults.style.display = "block";
         return;
     }
 
-    let selectedCollege = collegeDropdown.value;
-    let degrees = transferInfo[selectedCollege];
+// Group results by UNO degree
 
-    // Finding the matching degree object
-    let selectedObject = degrees.find(function (degree)
+    const degreeGroups = {};
+
+    filteredResults.forEach(pathway =>
     {
-        return degree.name === selectedDegree;
+        const degree = pathway.unoDegree;
+        if (!degreeGroups[degree])
+        {
+            degreeGroups[degree] = [];
+        }
+        degreeGroups[degree].push(pathway);
     });
 
-    // Display existing UNO pathway
-    if (selectedObject.unoDegree)
+    for (const unoDegree in degreeGroups)
     {
-        result.textContent = selectedObject.unoDegree;
-        currentLink = selectedObject.link;
-        submitButton.disabled = false;
+        const pathways = degreeGroups[unoDegree];
+        searchResults.appendChild(createOption({ text: unoDegree, className: "result-heading", disabled: true }));
+        pathways.forEach(p => { searchResults.appendChild( createOption({
+                    value: p.link,
+                    text: formatPathwayName(p.selectedCollege, p.name),
+                    className: "result-item"
+                })
+            );
+        });
+        searchResults.appendChild(createOption({ text: " ", disabled: true }));
     }
-    else
-    {
-        result.textContent = "No direct UNO pathway found.";
-    }
+
+    searchResults.style.display = "block";
 });
 
-// Submit button
-
-submitButton.addEventListener("click", function ()
+searchResults.addEventListener("change", function () 
 {
-    if (currentLink)
+    if (this.value) 
     {
-        window.open(currentLink, "_blank");
+        window.open(this.value, "_blank");
     }
 });
